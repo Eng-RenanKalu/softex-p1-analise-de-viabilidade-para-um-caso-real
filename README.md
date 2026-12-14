@@ -23,6 +23,3 @@ O objetivo é produzir uma recomendação técnica fundamentada sobre onde, como
 * `README.md` — Contexto geral do repositório, ferramentas e instruções de reprodução.
 * [`MEMORANDO_TECNICO.md`](./MEMORANDO_TECNICO.md) — Documento principal com a análise das funcionalidades, prompts, testes, riscos e recomendação técnica.
 * **Vídeo de Apresentação:** *[Link do YouTube (não listado) a ser inserido na etapa final]*
-
-## Autor
-* **Nome:** [Seu Nome Completo]
