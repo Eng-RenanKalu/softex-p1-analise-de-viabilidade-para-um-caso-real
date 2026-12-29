@@ -23,8 +23,8 @@ O objetivo é produzir uma recomendação técnica fundamentada sobre onde, como
 ## Estrutura dos Arquivos e Entregas
 - `README.md` — Contexto geral do repositório, ferramentas e instruções de reprodução.
 - [`MEMORANDO_TECNICO.md`](./MEMORANDO_TECNICO.md) — Documento principal com a análise das funcionalidades, prompts, testes, riscos e recomendação técnica.
-- **Tags/Releases:** `p1-basico` (concluído) → `p1-intermediario` (atual) → `p1-avancado` (próxima etapa).
-- **Vídeo de Apresentação:** *[Link do YouTube (não listado) a ser inserido na etapa final]*
+- **Tags/Releases:** `p1-basico` (concluído) → `p1-intermediario` (atual) → `p1-avancado` (Finalizado).
+- **Vídeo de Apresentação:** *[https://youtu.be/FYr1-aWrZy0]*
 
 ## Autor
 - **Nome:** Renan Calú Augusto
